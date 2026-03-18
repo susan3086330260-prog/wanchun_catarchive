@@ -1,0 +1,1142 @@
+/*Global Reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #e8d8c2;
+    font-family: 'Arial', sans-serif;
+}
+
+/*Header*/
+
+header{
+    background-color: #de9960;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1{
+    font-family: 'Modak', cursive;
+    font-size: 55px;
+    color: #f7e1c6;
+    white-space: nowrap; 
+}
+
+nav ul{
+    list-style: none;
+    display:flex;       
+    gap:60px; 
+}
+
+nav a{
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    color: #f7e1c6;
+    transition: opacity 0.2s ease;
+}
+nav a:hover{
+    opacity:0.7;
+}
+
+/*Hero Section*/
+
+.hero{
+    padding: 50px 0 40px 0;
+    text-align: center;
+}
+
+.hero_title{
+    font-family: 'modak', cursive;
+    font-size: 220px;
+    color: #d6a167;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+/*About Section*/
+
+.about{
+    padding: 50px 0 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.about_title{
+    font-size: 50px;
+    font-weight: 700;
+    color:#998675;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about_text{
+    max-width: 1100px;
+    font-size: 18px;
+    color:#998675;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/*Archive Section*/
+
+.archive{
+    padding: 10px 0;
+}
+
+.archive-sections_title {
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    color:#998675;
+    margin-bottom: 80px;
+}
+
+/*Grid Layout*/
+
+.archive-section_grid {
+    max-width: 1300px;
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:120px;
+}
+
+/*card component*/
+
+.card {
+    display:flex;
+    flex-direction: column;;
+}
+
+.card_title {
+    font-size: 24px;
+    font-weight: 700;
+    color:#998675;
+    margin-bottom:35px;
+    text-align: left;
+}
+
+.card_image {
+    width: 100%;
+    border: 25px solid #f7e1c6;
+    margin-bottom: 45px;
+}
+
+.card_button {
+    align-self: center;
+    background-color: #998675;
+    color: #f2f2f2;
+    font-size: 24px;
+    padding:14px 0;
+    width: 200px;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.card_button:hover {
+    background-color: #8a7562;
+}
+
+/* ===== Breedss Page ===== */
+
+/* ===== GLOBAL ===== */
+
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #e7ded3;
+}
+
+/* ===== HEADER ===== */
+
+.header {
+    background-color: #d49a5a;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+/* ===== HERO ===== */
+
+.hero {
+    position: relative;
+    background-color: #d49a5a;
+    text-align: center;
+    padding: 140px 20px;
+    overflow: hidden;
+}
+
+
+
+.hero::before {
+    content: "";
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 750px;     
+    height: 750px;
+
+    transform: translate(-50%, -50%);
+
+    background-image: url("images/catbreedsheadercat.PNG");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    opacity: 0.5;     
+    pointer-events: none;
+}
+
+
+
+.hero_title {
+    position: relative;
+    font-size: 120px;
+    color: #f8f1e8;
+    margin: 0;
+    z-index: 2;
+}
+
+/* ===== INTRO ===== */
+
+.breeds_intro {
+    text-align: center;
+    padding: 60px 20px;
+    color:#998675
+}
+
+.breeds_intro h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.breeds_intro p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ===== GRID ===== */
+
+.breeds_grid {
+    width: 85%;
+    margin: 0 auto 100px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+/* ===== CARD ===== */
+
+.breed_card {
+    background-color: #e9d6bf;
+    padding: 40px;
+    border-radius: 12px;
+
+    display: flex;
+    gap: 40px;
+
+    min-height: 300px; 
+}
+
+/* 图片 */
+
+.breed_card img {
+    width: 220px;
+    height: 220px;          
+    object-fit: contain;    
+    object-position: center;
+}
+
+/* right text */
+
+.breed_content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* 标题 */
+
+.breed_content h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color:#998675
+}
+
+/* 描述 */
+
+.breed_content p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color:#998675
+}
+
+/* 按钮 */
+
+.card_button {
+    display: inline-block;
+    margin-top: auto; 
+
+    padding: 12px 30px;
+    background-color: #8d7b68;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.card_button:hover {
+    background-color: #6f5f4f;
+}
+
+/* CATS DETAIL PAGE */
+
+/* ===== DETAIL PAGE ===== */
+
+.breed_detail {
+    padding: 80px 0;
+}
+
+.detail_title {
+    text-align: left;
+    font-size: 48px;
+    color: #8d7b68;
+    margin-bottom: 100px;
+}
+
+.detail_top {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.detail_top img {
+    width: 320px;
+    object-fit: contain;
+}
+
+.detail_text {
+    flex: 1;
+    line-height: 1.6;
+    color: #8d7b68;
+}
+
+.detail_hero h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+.breed_detail {
+    width: 85%;
+    margin: 80px auto;
+}
+
+.detail_top {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.detail_top img {
+    width: 350px;
+    object-fit: contain;
+}
+
+.detail_text {
+    flex: 1;
+}
+
+.detail_text p {
+    line-height: 1.6;
+    color: #8d7b68;
+}
+
+.characteristics_table,
+.info_table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.characteristics_table td,
+.info_table td {
+    border: 1px solid #8d7b68;
+    padding: 12px;
+    color: #8d7b68;
+}
+
+h3 {
+    margin-top: 40px;
+    color:#8d7b68;
+}
+
+/* HEALTH & CARE PAGE */
+/* ===== Healthcare HERO ===== */
+
+.hero{
+    position:relative;
+    height:600px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    height: 500px;
+}
+
+
+.breeds-page .hero{
+    background:#d49a5a;
+}
+
+
+.health-page .hero{
+    background:#7ea893;
+}
+
+
+.hero_title{
+    position:relative;
+    font-size:100px;
+    font-weight:700;
+    letter-spacing:2px;
+    z-index:2;
+}
+
+.breeds-page .hero_title{
+    color:#f8f1e8;
+}
+
+.health-page .hero_title{
+    color:#d8e7c5;
+}
+
+/* == cat image == */
+
+
+.hero::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    width:600px;
+    height:600px;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:contain;
+    z-index:1;
+}
+
+/* Breeds cat */
+.breeds-page .hero::before{
+    background-image:url("images/catbreedsheadercat.PNG");
+}
+
+/* Healthcare cat */
+.health-page .hero::before{
+    background-image:url("images/healthcareheader.PNG");
+}
+
+
+/* ==Intro Section==*/
+.health-intro{
+    color:#4d5b3f;
+    text-align:center;
+    padding: 80px 20px;
+}
+
+.health-intro h2{
+    font-size: 36px;
+    color: #74915a;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.health-intro p{
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #74915a;
+     text-align:justify
+}
+
+/* == Content blocks ==*/
+.health-block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px;
+    margin: 80px auto;
+    width: 85%;
+}
+
+.health-block.reverse{
+    flex-direction: row-reverse;
+}
+
+.health-text-box{
+    background-color: #e2fbce;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     flex-shrink: 0;
+}
+
+.health-text-box h4{
+    font-size: 26px;
+    color: #74915a;
+    font-weight: 500;
+}
+
+.health-image img{
+    width: 100%;
+    max-width: 100%;;
+    transition: transform 0.3s ease;
+}
+
+.health-image img:hover{
+    transform: scale(1.05);
+}
+
+.health-link{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+}
+
+
+/* ==Accordion Container== */
+
+.accordion-item{
+    margin-bottom: 20px;
+}
+/* == ACCORDION SYSTEM == */
+
+.accordion-header {
+    width: 100%;
+    padding: 18px 25px;
+    background: #f3f6ef;
+    border: none;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:  0.3s ease;
+}
+
+.accordion-header:hover {
+    background: #e2fbce;
+}
+
+.accordion-content {
+    display: none;
+    padding: 20px 25px;
+}
+
+.accordion-item.active .accordion-content {
+    display: block;
+}
+
+.accordion-item.active .accordion-content {
+    padding: 20px 25px;
+}
+/* == Section Main Title Bar == */
+
+.section-title{
+    background-color: #9eba83;
+    color: #f1e8d8;
+    padding: 22px 30px;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    
+}
+.health-page .section-title{
+    color: #4d5b3f;
+}
+
+/* ==Header Button== */
+
+.accordion-header{
+    width: 100%;
+    background-color: #cfe3b8;
+    border: none;
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 18px;
+    color: #6f815a;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: 500;
+}
+
+.accordion-header:hover{
+    background-color: #bcd69f;
+}
+
+/* ==Hidden Content Area== */
+
+.accordion-content{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+/* ==Active State== */
+
+.accordion-item.active .accordion-content{
+    background-color: #dbe8c9;
+    padding: 25px 30px;
+    margin-top: 8px;
+}
+
+
+.accordion-content p{
+    color: #5f7749;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.accordion-content ul{
+    padding-left: 18px;
+    color: #5f7749;
+    line-height: 1.6;
+}
+
+.accordion-content li{
+    margin-bottom: 8px;
+}
+
+.health-overview-container{
+    max-width: 1100px;     
+    margin: 0 auto;       
+    padding: 0 40px;    
+}
+
+
+/* ==Lifestyle Page==*/
+
+/* ===== HERO ===== */
+
+.lifestyle-page .hero{
+    position:relative;
+    height:500px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#8d7b68;
+    overflow:hidden;
+}
+
+.lifestyle-page .hero_title{
+    font-size:100px;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#f4e9dc;
+    z-index:2;
+}
+
+.lifestyle-page .hero::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:0;
+    transform:translateX(-50%);
+    width:600px;
+    height:600px;
+    background:url("images/lifestylecat.PNG") no-repeat center;
+    background-size:contain;
+    opacity:0.5;
+    pointer-events:none;
+    z-index: 1;
+}
+
+/* ===== INTRO ===== */
+
+.lifestyle-page .intro{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.lifestyle-page .intro h2{
+    font-size:38px;
+    margin-bottom:30px;
+    color:#544339;
+}
+
+.lifestyle-page .intro p{
+    max-width:820px;
+    margin:0 auto;
+    font-size:18px;
+    line-height:1.9;
+    color:#544339;
+    text-align: justify;
+}
+
+/* ===== SERVICES CONTAINER ===== */
+
+.services-container{
+    max-width:900px;
+    margin:0 auto 120px auto;
+    padding:0 20px;
+}
+
+.info-block{
+    max-width: 1100px;   
+    margin: 100px auto;  
+    padding: 0 40px;     
+    color:#544339
+}
+
+.info-block h2 {
+    color: #6b4f3a;
+    margin-bottom: 30px;
+    margin-top: 60px;
+}
+.lifestyle-page .info-block h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.lifestyle-page .info-block p {
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+.lifestyle-page .info-block li {
+    line-height: 1.9;
+    margin-bottom: 10px;
+}
+
+/* ===== ACCORDION ===== */
+
+.accordion-item{
+    border-bottom:1px solid #e5e5e5;
+}
+
+.accordion-header{
+    width:100%;
+    padding:22px 20px;
+    background:#f6f4f1;
+    border:none;
+    text-align:left;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition: 0.3s ease;
+}
+
+.accordion-header:hover{
+    background:#ece7e2;
+}
+
+.accordion-item.active > .accordion-header{
+    background:#e2d9d1;
+}
+
+.accordion-content{
+    display:none;
+    padding:20px;
+}
+
+.accordion-item.active > .accordion-content{
+    padding:20px;
+}
+
+/* ===== TABLE ===== */
+
+.food-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.food-table th,
+.food-table td{
+    border:1px solid #4b81ab;
+    padding:10px;
+    text-align:center;
+}
+
+.food-table th{
+    background:#e8e2dc;
+}
+
+/* ===== TOY GRID ===== */
+
+.toy-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.toy-item{
+    background:white;
+    padding:20px;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.05);
+    transition:transform 0.3s ease;
+}
+
+.toy-item:hover{
+    transform:translateY(-5px);
+}
+
+.toy-card{
+    padding:30px;
+    border-radius:18px;
+    background:#f6f4f1;
+    transition:all 0.3s ease;
+}
+
+.toy-card h4{
+    margin-bottom:18px;
+    font-size:18px;
+    color:#5b4333;
+}
+
+.toy-card ul{
+    padding-left:20px;
+}
+
+.toy-card li{
+    line-height:1.9;
+    margin-bottom:12px;
+    color:#5f544b;
+}
+
+.toy-title{
+    width:100%;
+    border:none;
+    background:none;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    margin-bottom:10px;
+    text-align:left;
+}
+
+.toy-detail{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.4s ease;
+}
+
+.toy-item.active .toy-detail{
+    max-height:500px;
+}
+
+    /* Intro */
+    .lifestyle-page .intro {
+        padding: 60px 20px;
+    }
+
+    .lifestyle-page .intro h2 {
+        font-size: 26px;
+    }
+
+    .lifestyle-page .intro p {
+        font-size: 16px;
+        line-height: 1.7;
+        text-align: left;
+    }
+
+    /* Info sections */
+    .info-block {
+        padding: 0 20px;
+        margin: 60px auto;
+    }
+
+    .info-block h2 {
+        font-size: 24px;
+        margin-top: 50px;
+    }
+
+    .info-block p,
+    .info-block li {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* Table */
+    .food-table {
+        font-size: 13px;
+        display: block;
+        overflow-x: auto;   
+        white-space: nowrap;
+    }
+
+    /* Toys grid */
+    .toy-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .toy-card {
+        padding: 20px;
+    }
+
+
+/*==Adoption Page==*/
+/* == ADOPTION HERO == */
+
+.adoption-page .hero{
+    position:relative;
+    height:500px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#c98c7c;   
+    overflow:hidden;
+}
+
+.adoption-page .hero_title{
+    font-size:100px;
+    font-weight:700;
+    letter-spacing:2px;
+    color:#fff5ec;
+    z-index:2;
+}
+
+.adoption-page .hero::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:0;
+    transform:translateX(-50%);
+    width:600px;
+    height:600px;
+    background:url("images/adoption.PNG") no-repeat center;
+    background-size:contain;
+    opacity:0.5;
+    pointer-events:none;
+    z-index:1;
+}
+
+/* ===== INTRO ===== */
+
+.adoption-page .intro{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.adoption-page .intro h2{
+    font-size:38px;
+    margin-bottom:30px;
+    color:#b28076;
+}
+
+.adoption-page .intro p{
+    max-width:820px;
+    margin:0 auto;
+    font-size:18px;
+    line-height:1.9;
+    color:#b28076;
+    text-align: justify;
+}
+
+/* Adoption Grid */
+
+.adoption-section {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 0 40px;
+}
+
+.adoption-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 50px;
+}
+
+/* Card */
+
+.adoption-card {
+    transition: 0.3s ease;
+}
+
+.adoption-card:hover {
+    transform: translateY(-6px);
+}
+
+.adoption-image {
+    width: 100%;
+    height: 220px;
+    background: #d6a094;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.adoption-info p {
+    margin-bottom: 8px;
+    line-height: 1.7;
+    color: #d79e8f;
+}
+
+
+/* ===== ABOUT PAGE ======== */
+
+.about-page .hero{
+    position: relative;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #9b895c; 
+    overflow: hidden;
+}
+
+.about-page .hero_title{
+    font-size: 90px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #fff5ec;
+    z-index: 2;
+}
+
+.about-page .hero::before{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 550px;
+    height: 550px;
+    background: url("images/aboutcat.PNG") no-repeat center;
+    background-size: contain;
+    opacity: 0.35; 
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* ===== About Text Section ===== */
+
+.about-page .about-intro{
+    max-width: 850px;
+    margin: 80px auto;
+    padding: 0 20px;
+    line-height: 1.8;
+    color: #9b895c;
+}
+
+.about-page .about-intro h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #9b895c; 
+    font-weight: 600;
+}
+
+.about-page .about-intro p{
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+@media (max-width: 768px){
+
+    /* ===== HERO ===== */
+    .hero{
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .hero::before{
+        width: 300px;
+        height: 300px;
+    }
+
+    .hero_title{
+        font-size: 40px;
+        white-space: normal;
+    }
+
+    header{
+        padding:20px 0px;
+        flex-wrap:wrap;
+    }
+
+    nav ul{
+        display:flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    nav a{
+        font-size:14px;
+    }
+    
+    .about_text {
+        font-size: 18px;
+        padding: 0 30px;
+    }
+
+    
+    .archive-section_grid,
+    .breeds_grid,
+    .adoption-grid,
+    .toy-grid{
+        grid-template-columns: 1fr;
+    }
+
+    /* ===== flex only phone ===== */
+
+    .breed_card,
+    .health-block,
+    .detail_top{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .detail_top img{
+        width: 220px;
+        margin: 0 auto 30px;
+    }
+
+    table{
+        display: block;
+        overflow-x: auto;
+    }
+}
